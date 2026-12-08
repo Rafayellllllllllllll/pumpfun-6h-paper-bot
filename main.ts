@@ -1,3 +1,4 @@
+// Pump.fun 6H Paper Bot: reuses the ember-paper-bot scalper unchanged; the kit SDK shim is byte-identical.
 // Ember Paper Bot: paper-money scalper for pump.fun bonding-curve replays.
 // Rotates through early curves with 0.01 SOL floors so the round-trip guardrail can clear.
 // Caps activity at 28 round trips: buy early coins once the size cap clears, take a quick
